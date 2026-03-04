@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #fdfde0; padding: 20px; }
+        h2 { margin-bottom: 20px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; }
+        input[type="text"], input[type="date"], select { padding: 5px; width: 250px; }
+        .radio-group, .checkbox-group { display: flex; flex-direction: column; gap: 5px; }
+        .inline { display: flex; gap: 15px; align-items: center; }
+        button { margin-top: 20px; padding: 5px 15px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form id="registrationForm">
+        <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName" required>
+        </div>
+
+        <div class="form-group">
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" required>
+        </div>
+
+        <div class="form-group">
+            <label>Gender</label>
+            <div class="inline">
+                <label><input type="radio" name="gender" value="Male" required> Male</label>
+                <label><input type="radio" name="gender" value="Female"> Female</label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="religion">Religion</label>
+            <select id="religion" name="religion" required>
+                <option value="">-- Select Religion --</option>
+                <option value="Islam">Islam</option>
+                <option value="Kristen">Kristen</option>
+                <option value="Katolik">Katolik</option>
+                <option value="Hindu">Hindu</option>
+                <option value="Budha">Budha</option>
+                <option value="Konghucu">Konghucu</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>How did you get information about SMK Telkom Malang?</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="source" value="Brochure"> Brochure</label>
+                <label><input type="checkbox" name="source" value="Newspaper"> Newspaper</label>
+                <label><input type="checkbox" name="source" value="Banner"> Banner</label>
+                <label><input type="checkbox" name="source" value="Website"> Website</label>
+                <label><input type="checkbox" name="source" value="Friend"> Friend</label>
+            </div>
+        </div>
+
+<button type="submit" onclick="window.open('https://www.instagram.com/smktelkommalang?igsh=cHdsM3I4a2hvd29j', '_blank'); return false;">
+    Submit
+</button>
+        </a>
+        <button type="reset" id="btnCancel">Cancel</button>
+    </form>
+
+    <script src="apasaja.js"></script>
+</body>
+</html>
